@@ -2,7 +2,7 @@
 
 DOCUMENT: https://docs.google.com/document/d/1KsSbI6IAIu_utik0P5wOEU5pC-wluc4t2Ceu4oluFW4/edit?usp=sharing
 
-**## COMMANDS USED:**
+## **COMMANDS USED:**
 
 To quit a file using vi = :!q
 Control C
